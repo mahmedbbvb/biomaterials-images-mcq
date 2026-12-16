@@ -1,3 +1,7 @@
 # Biomaterials Practical — image question bank
 
-Image-based MCQ bank for the Dental Biomaterials I (PDD131) practical exam. 70 questions, figures from the lecturer revision file, answers from the lecturer's answer key.
+Image-based MCQ bank for the Dental Biomaterials I (PDD131) practical exam.
+
+- 70 questions; every figure is taken from the lecturer's revision file "dental biomaterials I revision- Fall 2261.pptx".
+- Each correct answer is the lecturer's own answer key (slide notes) or the answer printed on the slide.
+- Opens on the first question, optional topic filter, shuffled options, saved progress, mistakes tab.
