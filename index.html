@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f766e">
+<title>البايو ماتيريال العملي — أسئلة بالصور</title>
+<link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-row">
+    <h1 class="brand">البايو ماتيريال العملي</h1>
+    <div class="tabs">
+      <button class="tab is-active" id="tabQuiz" type="button">الأسئلة</button>
+      <button class="tab" id="tabMistakes" type="button">الأخطاء <span class="badge" id="mistakeBadge">0</span></button>
+    </div>
+  </div>
+  <div class="meta">
+    <span id="counter">السؤال 1 من 1</span>
+    <span id="answeredCount" class="muted">0 مُجاب</span>
+  </div>
+  <div class="progress"><div class="progress-fill" id="progressFill"></div></div>
+  <div class="filter-row">
+    <label for="topicFilter" class="filter-label">الموضوع</label>
+    <select id="topicFilter" class="filter-select"></select>
+  </div>
+</header>
+
+<main>
+  <section id="quizView">
+    <figure class="image-card">
+      <img id="qImage" src="" alt="صورة السؤال" decoding="async">
+    </figure>
+    <p class="qtext" id="qText" dir="ltr"></p>
+    <div class="options" id="options" role="group" aria-label="الاختيارات"></div>
+    <div class="feedback" id="feedback" aria-live="polite"></div>
+    <p class="why" id="whyText" dir="ltr" hidden></p>
+
+    <div class="pagefoot">
+      <a class="foot-btn hub" href="https://mahmedbbvb.github.io/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 10.5 12 4l8 6.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 10v9.2c0 .5.4.8.9.8h10.2c.5 0 .9-.3.9-.8V10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>كل المواد</span></a>
+      <button id="introBtn" type="button" class="foot-btn">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="11.1" y="10.4" width="1.9" height="6.4" rx=".95" fill="currentColor"/><circle cx="12.05" cy="7.7" r="1.15" fill="currentColor"/></svg>
+        <span>عن التطبيق</span>
+      </button>
+      <button id="clearBtn" type="button" class="foot-btn danger">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 7h15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M9.4 7V5.2c0-.7.6-1.2 1.2-1.2h2.8c.7 0 1.2.5 1.2 1.2V7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M6.6 7.4l.8 11c.05.7.6 1.2 1.3 1.2h6.6c.7 0 1.25-.5 1.3-1.2l.8-11" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        <span>مسح التقدم</span>
+      </button>
+    </div>
+  </section>
+
+  <section id="mistakesView" hidden>
+    <div class="mistakes-head">
+      <h2>الأخطاء</h2>
+      <p class="muted" id="mistakesSummary"></p>
+    </div>
+    <div class="mistakes-list" id="mistakesList"></div>
+  </section>
+
+  <section id="aboutView" hidden>
+    <div class="card">
+      <h2>عن التطبيق</h2>
+      <p>بنك أسئلة بالصور للامتحان العملي — Dental Biomaterials I (PDD131).</p>
+      <p>كل صورة مأخوذة من ملف المراجعة <span dir="ltr">«dental biomaterials I revision - Fall 2261»</span>، وكل إجابة صحيحة مأخوذة من إجابة المحاضرة نفسها (ملاحظات السلايد) أو من نص الإجابة على السلايد.</p>
+      <p>الاختيارات بتتلخبط كل مرة، والتقدم محفوظ في المتصفح.</p>
+      <div class="about-actions">
+        <button class="nav-btn" id="aboutBack" type="button">رجوع للأسئلة</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<nav class="navbar">
+  <button class="nav-btn" id="prevBtn" type="button">السابق</button>
+  <button class="nav-btn primary" id="nextBtn" type="button">التالي</button>
+</nav>
+
+<script src="data.js?v=1"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>
