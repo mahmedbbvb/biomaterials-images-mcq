@@ -1,5 +1,6 @@
 /* Question bank built from the lecturer revision file: dental biomaterials I revision- Fall 2261.pptx */
-var QUESTIONS = [
+var QUESTIONS =
+[
  {
   "id": "lattice-density",
   "topic": "Crystal structure & defects",
@@ -11,7 +12,26 @@ var QUESTIONS = [
    "It has more grain boundaries than lattice (B)"
   ],
   "answer": 0,
-  "why": "The more atoms contained in a defined volume of space, the greater the density."
+  "why": "The more atoms contained in a defined volume of space, the greater the density.",
+  "terms": [
+   [
+    "density",
+    "الكثافة"
+   ],
+   [
+    "space lattice",
+    "الشبيكة الفراغية"
+   ],
+   [
+    "atoms",
+    "الذرات"
+   ],
+   [
+    "volume",
+    "الحجم"
+   ]
+  ],
+  "explain": "الكثافة بتتقاس بعدد الذرات اللي في نفس الحجم، مش بوزن الذرة. الشكل (A) فيه ذرات أقل في نفس المساحة، فكثافته أقل. الفخ: إنك تفتكر إن الذرة الأتقل وزنًا هي اللي بتزود الكثافة."
  },
  {
   "id": "line-defect",
@@ -24,33 +44,90 @@ var QUESTIONS = [
    "Substitutional impurity atom"
   ],
   "answer": 0,
-  "why": "The figure shows an edge dislocation, which is a line defect."
+  "why": "The figure shows an edge dislocation, which is a line defect.",
+  "terms": [
+   [
+    "line defect",
+    "عيب خطي"
+   ],
+   [
+    "dislocation",
+    "الخلع (انزلاق)"
+   ],
+   [
+    "cold working",
+    "التشكيل على البارد"
+   ],
+   [
+    "grain boundary",
+    "حدود الحبيبات"
+   ]
+  ],
+  "explain": "اللي في الصورة dislocation: مستوى نص زيادة من الذرات. ده عيب خطي، وهو اللي بيتحرك في التشكيل على البارد عشان المادة تتشكل."
  },
  {
   "id": "point-defect-impurity",
   "topic": "Crystal structure & defects",
-  "q": "Identify the type of imperfection shown in the figure.",
+  "q": "In the figure, the defect shown on the left (1) is ................ and on the right (2) is ................",
   "options": [
-   "Line defect (dislocation)",
-   "Impurity point defect",
-   "Grain boundary",
-   "Coring"
+   "Substitutional point defect / interstitial point defect",
+   "Interstitial point defect / substitutional point defect",
+   "Line defect / vacancy point defect",
+   "Substitutional point defect / line defect"
   ],
-  "answer": 1,
-  "why": "An extra (impurity) atom inside the lattice is a point defect."
+  "answer": 0,
+  "why": "On the left a foreign atom replaces a normal lattice atom (substitutional); on the right small atoms sit between the lattice atoms (interstitial).",
+  "terms": [
+   [
+    "substitutional point defect",
+    "عيب نقطي استبدالي"
+   ],
+   [
+    "interstitial point defect",
+    "عيب نقطي بيني"
+   ],
+   [
+    "impurity atom",
+    "ذرة شائبة"
+   ],
+   [
+    "lattice site",
+    "موقع في الشبيكة"
+   ]
+  ],
+  "explain": "على الشمال (1) ذرة غريبة واقفة مكان ذرة أصلية → substitutional. على اليمين (2) ذرات صغيرة داخلة في الفراغات بين الذرات → interstitial. الاتنين اسمهم impurity point defect، بس المطلوب هنا التفصيل."
  },
  {
   "id": "substitutional-conditions",
   "topic": "Crystal structure & defects",
   "q": "Which of the following is NOT one of the conditions for forming a substitutional solid solution alloy?",
   "options": [
-   "Same crystalline lattice",
-   "Same valence",
-   "A difference in atomic size greater than 15%",
-   "No chemical affinity"
+   "The same crystalline space lattice",
+   "The same chemical valence",
+   "An atomic size difference greater than 15%",
+   "No chemical affinity between the atoms"
   ],
   "answer": 2,
-  "why": "The four conditions: same crystalline lattice, same valence, no chemical affinity, and less than 15% difference in atomic size."
+  "why": "The four conditions: same crystalline lattice, same valence, no chemical affinity, and less than 15% difference in atomic size.",
+  "terms": [
+   [
+    "solid solution",
+    "محلول جامد"
+   ],
+   [
+    "valence",
+    "التكافؤ"
+   ],
+   [
+    "chemical affinity",
+    "الألفة الكيميائية"
+   ],
+   [
+    "atomic size",
+    "الحجم الذري"
+   ]
+  ],
+  "explain": "شروط المحلول الجامد الاستبدالي: نفس الشبيكة، نفس التكافؤ، مفيش ألفة كيميائية، والفرق في الحجم أقل من 15%. السؤال بـNOT، فالإجابة هي «أكبر من 15%» لأنها عكس الشرط. الفخ: إنك تقرا الشرط صح وتنسى كلمة NOT."
  },
  {
   "id": "cooling-curve-solid-solution",
@@ -63,7 +140,26 @@ var QUESTIONS = [
    "Two pure metals with the same melting point"
   ],
   "answer": 1,
-  "why": "A solid solution alloy shows a melting range (sloping freezing range), not a single melting point."
+  "why": "A solid solution alloy shows a melting range (sloping freezing range), not a single melting point.",
+  "terms": [
+   [
+    "cooling curve",
+    "منحنى التبريد"
+   ],
+   [
+    "solid solution alloy",
+    "سبيكة محلول جامد"
+   ],
+   [
+    "eutectic alloy",
+    "سبيكة يوتكتيك"
+   ],
+   [
+    "freezing range",
+    "مدى التجمد"
+   ]
+  ],
+  "explain": "المنحنى فيه منطقة L+S مائلة، يعني مدى تجمد مش نقطة انصهار واحدة. المعدن النقي بيفضل عند درجة ثابتة (خط أفقي)، فده مش معدن نقي. ولو كان eutectic كان هيبان خط أفقي عند درجة واطية."
  },
  {
   "id": "homogenized-vs-cored",
@@ -76,7 +172,26 @@ var QUESTIONS = [
    "Cold worked / annealed"
   ],
   "answer": 1,
-  "why": "The homogenized structure is uniform (1), while the cored structure has a different composition in the core (2)."
+  "why": "The homogenized structure is uniform (1), while the cored structure has a different composition in the core (2).",
+  "terms": [
+   [
+    "homogenized structure",
+    "تركيب متجانس"
+   ],
+   [
+    "cored structure",
+    "تركيب بقلب مختلف"
+   ],
+   [
+    "segregation",
+    "انفصال العناصر"
+   ],
+   [
+    "Ag / Pd atoms",
+    "ذرات الفضة والبلاديوم"
+   ]
+  ],
+  "explain": "(1) الذرات متوزعة بانتظام في كل الحجم → homogenized. (2) القلب مختلف التركيب عن السطح بسبب التبريد السريع (segregation) → cored."
  },
  {
   "id": "grain-size-factors",
@@ -89,7 +204,26 @@ var QUESTIONS = [
    "The colour of the alloy"
   ],
   "answer": 3,
-  "why": "The factors affecting grain size are: amount and rate of cooling, rate of crystallization and nucleation, and nucleating agents."
+  "why": "The factors affecting grain size are: amount and rate of cooling, rate of crystallization and nucleation, and nucleating agents.",
+  "terms": [
+   [
+    "grain size",
+    "حجم الحبيبات"
+   ],
+   [
+    "nucleation",
+    "التنوية"
+   ],
+   [
+    "grain refiner",
+    "محسّن حجم الحبيبات"
+   ],
+   [
+    "cooling rate",
+    "معدل التبريد"
+   ]
+  ],
+  "explain": "اللي بيأثر على حجم الحبيبات: كمية ومعدل التبريد، معدل التبلور والتنوية، ومواد التنوية. لون السبيكة ملوش أي علاقة، فهو الإجابة."
  },
  {
   "id": "rapid-cooling-grains",
@@ -102,7 +236,26 @@ var QUESTIONS = [
    "A single crystal"
   ],
   "answer": 0,
-  "why": "Rapid cooling gives a large number of nuclei, so small grains; slow cooling gives large grains."
+  "why": "Rapid cooling gives a large number of nuclei, so small grains; slow cooling gives large grains.",
+  "terms": [
+   [
+    "rapid cooling",
+    "تبريد سريع"
+   ],
+   [
+    "nuclei",
+    "النوى"
+   ],
+   [
+    "grains",
+    "الحبيبات"
+   ],
+   [
+    "casting",
+    "الصب"
+   ]
+  ],
+  "explain": "التبريد السريع بيعمل نوى كتير في وقت قصير، فالحبيبات بتطلع صغيرة. التبريد البطيء بيدي نوى قليلة فالحبيبات بتكبر."
  },
  {
   "id": "denture-base-rigidity",
@@ -115,20 +268,58 @@ var QUESTIONS = [
    "Density"
   ],
   "answer": 1,
-  "why": "High rigidity (modulus of elasticity) allows the denture base to be used in a thin section."
+  "why": "High rigidity (modulus of elasticity) allows the denture base to be used in a thin section.",
+  "terms": [
+   [
+    "rigidity",
+    "الصلابة (مقاومة الانحناء)"
+   ],
+   [
+    "modulus of elasticity",
+    "معامل المرونة"
+   ],
+   [
+    "denture base",
+    "قاعدة الطقم"
+   ],
+   [
+    "thin section",
+    "مقطع رقيق"
+   ]
+  ],
+  "explain": "قاعدة الطقم لازم تكون rigid عشان تتحمل من غير ما تتني، وعشان كده تقدر تعملها رقيقة. السلايد بتساوي الـrigidity بـmodulus of elasticity."
  },
  {
   "id": "bar-stresses",
   "topic": "Mechanical properties",
   "q": "The types of stress induced in this bar are:",
   "options": [
-   "Tensile, compressive and shear (complex stress)",
-   "Tensile stress only",
-   "Compressive stress only",
-   "Torsion and bending only"
+   "Tensile, compressive and shear stresses together",
+   "Tensile stress only, along the whole bar",
+   "Compressive stress only, at the supports",
+   "Torsion stress only, around the long axis"
   ],
   "answer": 0,
-  "why": "The lower portion is in tension, the top in compression, and the sides reveal shear stresses."
+  "why": "The lower portion is in tension, the top in compression, and the sides reveal shear stresses.",
+  "terms": [
+   [
+    "tensile stress",
+    "إجهاد شد"
+   ],
+   [
+    "compressive stress",
+    "إجهاد ضغط"
+   ],
+   [
+    "shear stress",
+    "إجهاد قص"
+   ],
+   [
+    "three-point loading",
+    "تحميل من ثلاث نقاط"
+   ]
+  ],
+  "explain": "في البار المحمّل من النص، السطح العلوي مضغوط والسفلي مشدود، وعند الأطراف فيه قص. فالإجهادات مركبة: شد + ضغط + قص."
  },
  {
   "id": "strain-calculation",
@@ -141,7 +332,26 @@ var QUESTIONS = [
    "0.02 (2%)"
   ],
   "answer": 1,
-  "why": "Strain = change in length / original length = 2 / 5 = 0.4, i.e. an elongation of 40%."
+  "why": "Strain = change in length / original length = 2 / 5 = 0.4, i.e. an elongation of 40%.",
+  "terms": [
+   [
+    "strain",
+    "الانفعال"
+   ],
+   [
+    "elongation",
+    "الاستطالة"
+   ],
+   [
+    "original length",
+    "الطول الأصلي"
+   ],
+   [
+    "change in length",
+    "التغير في الطول"
+   ]
+  ],
+  "explain": "الانفعال = التغير في الطول ÷ الطول الأصلي = 2 ÷ 5 = 0.4، يعني 40%. الفخ: إنك تقسم على الطول الجديد 7 فتطلع رقم غلط."
  },
  {
   "id": "ductility-elongation",
@@ -154,7 +364,26 @@ var QUESTIONS = [
    "Both are equal because both started at 10 mm"
   ],
   "answer": 0,
-  "why": "Material A extends from 10 mm to 15 mm, a higher percentage of elongation, so it is more ductile."
+  "why": "Material A extends from 10 mm to 15 mm, a higher percentage of elongation, so it is more ductile.",
+  "terms": [
+   [
+    "ductility",
+    "القابلية للسحب (الليونة)"
+   ],
+   [
+    "percentage elongation",
+    "نسبة الاستطالة"
+   ],
+   [
+    "deformation",
+    "التشكل"
+   ],
+   [
+    "brittleness",
+    "القصافة"
+   ]
+  ],
+  "explain": "المادة A استطالت من 10 لـ15 مم (50%)، والمادة B من 10 لـ11 مم (10%). اللي بيستطيل أكتر هو الأكثر ductility."
  },
  {
   "id": "stiffer-material",
@@ -167,7 +396,26 @@ var QUESTIONS = [
    "Material B, because its curve is longer"
   ],
   "answer": 0,
-  "why": "The steeper the elastic part of the curve, the higher the modulus of elasticity, so A is stiffer."
+  "why": "The steeper the elastic part of the curve, the higher the modulus of elasticity, so A is stiffer.",
+  "terms": [
+   [
+    "stiffness",
+    "الصلابة"
+   ],
+   [
+    "slope",
+    "الميل"
+   ],
+   [
+    "modulus of elasticity",
+    "معامل المرونة"
+   ],
+   [
+    "elastic region",
+    "المنطقة المرنة"
+   ]
+  ],
+  "explain": "كل ما ميل الجزء المرن يكون أعلى، معامل المرونة أعلى، والمادة أصلب. خط A أشد ميلًا من B، فـA هي الأكثر صلابة."
  },
  {
   "id": "denture-base-rigid-why",
@@ -180,7 +428,26 @@ var QUESTIONS = [
    "To lower the glass transition temperature"
   ],
   "answer": 0,
-  "why": "Rigidity gives equal stress distribution and allows thin sections, which are more comfortable for the patient."
+  "why": "Rigidity gives equal stress distribution and allows thin sections, which are more comfortable for the patient.",
+  "terms": [
+   [
+    "rigidity",
+    "الصلابة"
+   ],
+   [
+    "stress distribution",
+    "توزيع الإجهادات"
+   ],
+   [
+    "comfort",
+    "الراحة"
+   ],
+   [
+    "denture base",
+    "قاعدة الطقم"
+   ]
+  ],
+  "explain": "القاعدة الـrigid بتوزع إجهاد المضغ بالتساوي على الأنسجة، فتبقى مريحة للمريض وتقدر تعملها رقيقة. لو اتنت هتضغط على منطقة واحدة وتعمل ألم."
  },
  {
   "id": "resilience-toughness",
@@ -193,7 +460,26 @@ var QUESTIONS = [
    "Ductility / brittleness"
   ],
   "answer": 1,
-  "why": "Area under the elastic part = resilience; area under the whole curve (elastic + plastic) = toughness."
+  "why": "Area under the elastic part = resilience; area under the whole curve (elastic + plastic) = toughness.",
+  "terms": [
+   [
+    "resilience",
+    "المرونة (طاقة المنطقة المرنة)"
+   ],
+   [
+    "toughness",
+    "المتانة (الطاقة الكلية)"
+   ],
+   [
+    "elastic region",
+    "المنطقة المرنة"
+   ],
+   [
+    "plastic deformation",
+    "التشكل اللدن"
+   ]
+  ],
+  "explain": "المساحة تحت الجزء المرن = resilience، والمساحة تحت المنحنى كله (مرن + لدن) = toughness. الفخ: الاتنين مساحة تحت منحنى، الفرق في الحدود."
  },
  {
   "id": "izod-test",
@@ -206,7 +492,26 @@ var QUESTIONS = [
    "Knoop test / elastic modulus"
   ],
   "answer": 1,
-  "why": "The pendulum impact machine is the Izod test, used to measure impact strength."
+  "why": "The pendulum impact machine is the Izod test, used to measure impact strength.",
+  "terms": [
+   [
+    "Izod test",
+    "اختبار إيزود"
+   ],
+   [
+    "impact strength",
+    "مقاومة الصدم"
+   ],
+   [
+    "pendulum",
+    "البندول"
+   ],
+   [
+    "specimen",
+    "العينة"
+   ]
+  ],
+  "explain": "مطرقة بندول بتضرب عينة مثبتة من طرف واحد = Izod، وبيتقاس بيها مقاومة الصدم (impact strength)."
  },
  {
   "id": "charpy-test",
@@ -219,20 +524,58 @@ var QUESTIONS = [
    "Vickers / surface hardness"
   ],
   "answer": 0,
-  "why": "The pendulum hammer striking the specimen is the Charpy impact test, measuring impact strength."
+  "why": "The pendulum hammer striking the specimen is the Charpy impact test, measuring impact strength.",
+  "terms": [
+   [
+    "Charpy test",
+    "اختبار شاربي"
+   ],
+   [
+    "impact strength",
+    "مقاومة الصدم"
+   ],
+   [
+    "anvil",
+    "السندان"
+   ],
+   [
+    "specimen",
+    "العينة"
+   ]
+  ],
+  "explain": "نفس فكرة البندول، بس العينة مسنودة على سندان من الناحيتين = Charpy، وبرضه بيقيس impact strength. الاتنين بيقيسوا نفس الحاجة والفرق في وضع العينة."
  },
  {
   "id": "brazilian-test",
   "topic": "Mechanical properties",
   "q": "This test is termed ................ test, and is used to measure ................",
   "options": [
-   "Brazilian (diametral compression) / tensile strength of brittle materials",
-   "Three-point bending / transverse strength",
-   "Izod / impact strength",
-   "Vickers / hardness"
+   "Brazilian test / tensile strength of brittle materials",
+   "Three-point bending test / transverse strength",
+   "Izod test / impact strength of brittle materials",
+   "Vickers test / surface hardness of brittle materials"
   ],
   "answer": 0,
-  "why": "Loading a disc across its diameter is the Brazilian (diametral compression) test, an indirect tensile test for brittle materials."
+  "why": "Loading a disc across its diameter is the Brazilian (diametral compression) test, an indirect tensile test for brittle materials.",
+  "terms": [
+   [
+    "Brazilian test",
+    "الاختبار البرازيلي"
+   ],
+   [
+    "diametral compression",
+    "ضغط قطري"
+   ],
+   [
+    "tensile strength",
+    "مقاومة الشد"
+   ],
+   [
+    "brittle material",
+    "مادة قصفة"
+   ]
+  ],
+  "explain": "قرص بيتضغط من القطر، فالشد بيظهر في نص القرص. ده شد غير مباشر، وبيستخدم لقياس tensile strength للمواد القصفة زي السيراميك."
  },
  {
   "id": "fatigue-limit",
@@ -245,20 +588,58 @@ var QUESTIONS = [
    "5000"
   ],
   "answer": 1,
-  "why": "The curve levels off at 500 MPa, which is the fatigue limit."
+  "why": "The curve levels off at 500 MPa, which is the fatigue limit.",
+  "terms": [
+   [
+    "fatigue limit",
+    "حد الإجهاد المتكرر"
+   ],
+   [
+    "number of cycles",
+    "عدد الدورات"
+   ],
+   [
+    "stress",
+    "الإجهاد"
+   ],
+   [
+    "S-N curve",
+    "منحنى الإجهاد وعدد الدورات"
+   ]
+  ],
+  "explain": "المنحنى بيثبت عند 500 MPa مهما زاد عدد الدورات، فالـ500 هي fatigue limit. الفخ: 5000 دي عدد دورات، مش قيمة إجهاد."
  },
  {
   "id": "hardness-definition",
   "topic": "Mechanical properties",
   "q": "Resistance of a material to scratching is termed ................ and it is measured by:",
   "options": [
-   "Rigidity / the stress-strain test",
-   "Hardness / Rockwell, Vickers, Knoop, Brinell and Shore A tests",
-   "Toughness / impact tests",
-   "Ductility / the elongation test"
+   "Rigidity / the slope of the stress-strain curve",
+   "Hardness / Brinell, Rockwell, Vickers and Knoop tests",
+   "Toughness / the Charpy and Izod impact tests",
+   "Ductility / the elongation percentage test"
   ],
   "answer": 1,
-  "why": "Hardness is the resistance to scratching; it is measured by Rockwell, Vickers, Knoop, Brinell and Shore A tests."
+  "why": "Hardness is the resistance to scratching; it is measured by Rockwell, Vickers, Knoop, Brinell and Shore A tests.",
+  "terms": [
+   [
+    "hardness",
+    "الصلابة (مقاومة الخدش)"
+   ],
+   [
+    "indentation",
+    "الانطباع"
+   ],
+   [
+    "Brinell / Rockwell / Vickers / Knoop",
+    "اختبارات صلابة"
+   ],
+   [
+    "scratching",
+    "الخدش"
+   ]
+  ],
+  "explain": "مقاومة الخدش = hardness، وبتتقاس بـBrinell وRockwell وVickers وKnoop وShore A. الصورة بتوضح خدوش على سطح عربية، وده معنى الخدش."
  },
  {
   "id": "elastic-behaviour",
@@ -271,12 +652,31 @@ var QUESTIONS = [
    "Viscoelastic"
   ],
   "answer": 0,
-  "why": "The strain appears immediately and disappears immediately and completely on removal of the load: elastic."
+  "why": "The strain appears immediately and disappears immediately and completely on removal of the load: elastic.",
+  "terms": [
+   [
+    "elastic",
+    "مرن"
+   ],
+   [
+    "strain",
+    "الانفعال"
+   ],
+   [
+    "load",
+    "الحمل"
+   ],
+   [
+    "recovery",
+    "الرجوع للشكل الأصلي"
+   ]
+  ],
+  "explain": "الانفعال ظهر فورًا مع الحمل واختفى فورًا بعد شيله، ومفيش أي تشكل باقي → elastic."
  },
  {
   "id": "viscous-behaviour",
   "topic": "Mechanical properties",
-  "q": "From the figure, the material is:",
+  "q": "From the figure, the behaviour of this material is:",
   "options": [
    "Elastic",
    "Anelastic",
@@ -284,7 +684,26 @@ var QUESTIONS = [
    "Viscoelastic"
   ],
   "answer": 2,
-  "why": "The strain increases with time and there is no recovery: viscous."
+  "why": "The strain increases with time and there is no recovery: viscous.",
+  "terms": [
+   [
+    "viscous",
+    "لزج"
+   ],
+   [
+    "permanent deformation",
+    "تشكل دائم"
+   ],
+   [
+    "creep",
+    "الزحف"
+   ],
+   [
+    "recovery",
+    "الرجوع"
+   ]
+  ],
+  "explain": "الانفعال بيكبر مع الوقت ومش بيرجع خالص بعد شيل الحمل → viscous، زي السوائل."
  },
  {
   "id": "high-hardness-advantage",
@@ -297,7 +716,26 @@ var QUESTIONS = [
    "It lowers the modulus of elasticity"
   ],
   "answer": 0,
-  "why": "High hardness keeps the polished surface of the restoration without scratching."
+  "why": "High hardness keeps the polished surface of the restoration without scratching.",
+  "terms": [
+   [
+    "hardness",
+    "الصلابة"
+   ],
+   [
+    "surface finish",
+    "نعومة السطح"
+   ],
+   [
+    "scratching",
+    "الخدش"
+   ],
+   [
+    "polishing",
+    "التلميع"
+   ]
+  ],
+  "explain": "الصلابة العالية بتحافظ على السطح الملمّع من غير خدش، فالتهم يفضل لامع ومش بيتجمع فيه بلاك."
  },
  {
   "id": "modulus-of-elasticity",
@@ -310,7 +748,26 @@ var QUESTIONS = [
    "Strain / elongation"
   ],
   "answer": 0,
-  "why": "The slope of the elastic part is the modulus of elasticity, and it measures rigidity."
+  "why": "The slope of the elastic part is the modulus of elasticity, and it measures rigidity.",
+  "terms": [
+   [
+    "modulus of elasticity",
+    "معامل المرونة"
+   ],
+   [
+    "slope",
+    "الميل"
+   ],
+   [
+    "rigidity",
+    "الصلابة"
+   ],
+   [
+    "elastic portion",
+    "الجزء المرن"
+   ]
+  ],
+  "explain": "ميل الجزء المرن من منحنى الإجهاد والانفعال = modulus of elasticity، وهو اللي بيقيس rigidity المادة."
  },
  {
   "id": "indentation-softness",
@@ -323,7 +780,26 @@ var QUESTIONS = [
    "No indentation at all"
   ],
   "answer": 0,
-  "why": "The deeper or larger the indentation area, the softer the material."
+  "why": "The deeper or larger the indentation area, the softer the material.",
+  "terms": [
+   [
+    "indentation",
+    "الانطباع"
+   ],
+   [
+    "hardness",
+    "الصلابة"
+   ],
+   [
+    "indenter",
+    "أداة الاختراق"
+   ],
+   [
+    "indentation area",
+    "مساحة الانطباع"
+   ]
+  ],
+  "explain": "كل ما الانطباع يكون أعمق أو مساحته أكبر، المادة أطرى. الصلابة هي مقاومة اختراق جسم صلب للسطح."
  },
  {
   "id": "colour-parameters",
@@ -336,7 +812,26 @@ var QUESTIONS = [
    "Fluorescence, opalescence and metamerism"
   ],
   "answer": 0,
-  "why": "The three parameters are hue, chroma and value."
+  "why": "The three parameters are hue, chroma and value.",
+  "terms": [
+   [
+    "hue",
+    "درجة اللون"
+   ],
+   [
+    "value",
+    "الفتح والغتم"
+   ],
+   [
+    "chroma",
+    "شدة اللون"
+   ],
+   [
+    "shade guide",
+    "دليل الألوان"
+   ]
+  ],
+  "explain": "العين بتميز 3 حاجات بس: hue وvalue وchroma. والسلايد بتقول إن value أهم واحد لأنه بيدل على صلاحية السن."
  },
  {
   "id": "primary-secondary-colours",
@@ -349,7 +844,26 @@ var QUESTIONS = [
    "Neutral / secondary"
   ],
   "answer": 1,
-  "why": "Red, green and blue are the primary colours; magenta, cyan and yellow are the secondary colours."
+  "why": "Red, green and blue are the primary colours; magenta, cyan and yellow are the secondary colours.",
+  "terms": [
+   [
+    "primary colours",
+    "الألوان الأساسية"
+   ],
+   [
+    "secondary colours",
+    "الألوان الثانوية"
+   ],
+   [
+    "complementary colours",
+    "الألوان المتتامة"
+   ],
+   [
+    "white",
+    "الأبيض"
+   ]
+  ],
+  "explain": "أحمر + أخضر + أزرق = primary، وماجنتا + سيان + أصفر = secondary. وأي لون أساسي + اللون الثانوي المقابله = أبيض، ودول الـcomplementary."
  },
  {
   "id": "metamerism",
@@ -362,7 +876,26 @@ var QUESTIONS = [
    "Colour stability"
   ],
   "answer": 0,
-  "why": "The same object appearing a different colour under a different light source is metamerism."
+  "why": "The same object appearing a different colour under a different light source is metamerism.",
+  "terms": [
+   [
+    "metamerism",
+    "تغير اللون بتغير الإضاءة"
+   ],
+   [
+    "light source",
+    "مصدر الإضاءة"
+   ],
+   [
+    "colour match",
+    "مطابقة اللون"
+   ],
+   [
+    "daylight",
+    "ضوء النهار"
+   ]
+  ],
+  "explain": "نفس الجسم بيبان بلون مختلف تحت مصدر إضاءة مختلف = metamerism. عشان كده اختيار لون السن لازم يكون تحت نفس الإضاءة."
  },
  {
   "id": "crown-uv-dark",
@@ -375,7 +908,26 @@ var QUESTIONS = [
    "It has a rougher polished surface"
   ],
   "answer": 0,
-  "why": "Natural teeth fluoresce; the crown looks dark because it lacks a fluorescing agent."
+  "why": "Natural teeth fluoresce; the crown looks dark because it lacks a fluorescing agent.",
+  "terms": [
+   [
+    "fluorescence",
+    "الفلورة"
+   ],
+   [
+    "ultraviolet light",
+    "الأشعة فوق البنفسجية"
+   ],
+   [
+    "fluorescing agent",
+    "مادة فلورية"
+   ],
+   [
+    "porcelain crown",
+    "تاج بورسلين"
+   ]
+  ],
+  "explain": "الأسنان الطبيعية فيها مواد بتلمع تحت الأشعة فوق البنفسجية. التاج البورسلين اللي مفيهوش fluorescing agent بيبان غامق."
  },
  {
   "id": "acid-etching-effect",
@@ -388,7 +940,26 @@ var QUESTIONS = [
    "Removing the smear layer only"
   ],
   "answer": 2,
-  "why": "Acid etching increases surface energy, surface area and surface roughness (microirregularities)."
+  "why": "Acid etching increases surface energy, surface area and surface roughness (microirregularities).",
+  "terms": [
+   [
+    "acid etching",
+    "التنقير بالحمض"
+   ],
+   [
+    "surface energy",
+    "طاقة السطح"
+   ],
+   [
+    "surface roughness",
+    "خشونة السطح"
+   ],
+   [
+    "surface area",
+    "مساحة السطح"
+   ]
+  ],
+  "explain": "الحمض بيعمل حفر ميكروسكوبي في المينا، فبيزود مساحة السطح وخشونته وطاقته، وده اللي بيمسك الراتنج. الفخ: مين «بيزيد» ومين «بيقل»."
  },
  {
   "id": "etched-enamel-layers",
@@ -401,7 +972,26 @@ var QUESTIONS = [
    "Primer / phosphoric acid"
   ],
   "answer": 0,
-  "why": "(1) is the composite filling material and (2) is the bonding agent."
+  "why": "(1) is the composite filling material and (2) is the bonding agent.",
+  "terms": [
+   [
+    "resin tags",
+    "تشعبات الراتنج"
+   ],
+   [
+    "bonding agent",
+    "عامل الربط"
+   ],
+   [
+    "composite",
+    "الكومبوزيت"
+   ],
+   [
+    "enamel rods",
+    "أعمدة المينا"
+   ]
+  ],
+  "explain": "(1) اللي فوق = الكومبوزيت، و(2) اللي نازل بين أعمدة المينا = bonding agent. السلايد كتبت الترتيب ده بنفسه."
  },
  {
   "id": "glass-ionomer-bond",
@@ -414,20 +1004,58 @@ var QUESTIONS = [
    "Resin monomers"
   ],
   "answer": 0,
-  "why": "The carboxylic group gives true chemical adhesion to the tooth structure."
+  "why": "The carboxylic group gives true chemical adhesion to the tooth structure.",
+  "terms": [
+   [
+    "carboxylic group",
+    "مجموعة الكربوكسيل"
+   ],
+   [
+    "chemical bonding",
+    "ربط كيميائي"
+   ],
+   [
+    "glass ionomer",
+    "الجلاس أيونومر"
+   ],
+   [
+    "zinc polycarboxylate",
+    "بولي كربوكسيلات الزنك"
+   ]
+  ],
+  "explain": "المجموعات الكربوكسيلية هي اللي بتعمل ربط كيميائي حقيقي مع الكالسيوم في نسيج السن، فمينفعش نستخدمهم كأسمنت مؤقت."
  },
  {
   "id": "etching-purpose",
   "topic": "Adhesion & bonding",
   "q": "The procedure shown in the figure is ................ and its purpose is ................",
   "options": [
-   "Polishing / reducing plaque accumulation",
-   "Acid etching / increasing surface energy, surface area and microirregularities",
-   "Priming / wetting the dentine",
-   "Sandblasting / removing the smear layer"
+   "Polishing / reducing plaque accumulation on enamel",
+   "Acid etching / increasing surface energy and roughness",
+   "Priming / wetting the dentine with a bonding agent",
+   "Sandblasting / removing the smear layer from dentine"
   ],
   "answer": 1,
-  "why": "Acid etching increases surface energy, surface area and microirregularities."
+  "why": "Acid etching increases surface energy, surface area and microirregularities.",
+  "terms": [
+   [
+    "acid etching",
+    "التنقير بالحمض"
+   ],
+   [
+    "microirregularities",
+    "نتوءات ميكروسكوبية"
+   ],
+   [
+    "surface energy",
+    "طاقة السطح"
+   ],
+   [
+    "gel etchant",
+    "جل الحمض"
+   ]
+  ],
+  "explain": "الصورة فيها جل حمض على المينا = acid etching، والغرض زيادة مساحة السطح وخشونته وطاقته. في العاج السلايد بتقول العكس في الطاقة: طاقة السطح بتقل والخشونة بتزيد."
  },
  {
   "id": "elastic-impression-snap",
@@ -440,7 +1068,26 @@ var QUESTIONS = [
    "Increase the permanent deformation"
   ],
   "answer": 1,
-  "why": "A sharp snap increases tear strength and decreases permanent deformation."
+  "why": "A sharp snap increases tear strength and decreases permanent deformation.",
+  "terms": [
+   [
+    "elastic impression",
+    "طبعة مرنة"
+   ],
+   [
+    "tear strength",
+    "مقاومة التمزق"
+   ],
+   [
+    "permanent deformation",
+    "التشكل الدائم"
+   ],
+   [
+    "viscoelastic",
+    "لزج مرن"
+   ]
+  ],
+  "explain": "مواد الطبعة المرنة viscoelastic، فالسحب السريع (sharp snap) بيزود مقاومة التمزق ويقلل التشكل الدائم."
  },
  {
   "id": "denture-retention",
@@ -453,7 +1100,26 @@ var QUESTIONS = [
    "Neither adhesion nor cohesion"
   ],
   "answer": 2,
-  "why": "Denture retention depends on both adhesion and cohesion."
+  "why": "Denture retention depends on both adhesion and cohesion.",
+  "terms": [
+   [
+    "adhesion",
+    "الالتصاق"
+   ],
+   [
+    "cohesion",
+    "التماسك"
+   ],
+   [
+    "retention",
+    "ثبات الطقم"
+   ],
+   [
+    "saliva",
+    "اللعاب"
+   ]
+  ],
+  "explain": "اللعاب بيلزق الطقم بالأنسجة (adhesion) وبيتماسك مع نفسه (cohesion)، فالثبات محتاج الاتنين مع بعض."
  },
  {
   "id": "lower-surface-tension",
@@ -466,20 +1132,58 @@ var QUESTIONS = [
    "Both have the same surface tension"
   ],
   "answer": 1,
-  "why": "The adhesive that spreads and wets the surface better has the lower surface tension."
+  "why": "The adhesive that spreads and wets the surface better has the lower surface tension.",
+  "terms": [
+   [
+    "surface tension",
+    "التوتر السطحي"
+   ],
+   [
+    "contact angle",
+    "زاوية التلامس"
+   ],
+   [
+    "wetting",
+    "التبليل"
+   ],
+   [
+    "acute angle",
+    "زاوية حادة"
+   ]
+  ],
+  "explain": "زاوية التلامس الحادة معناها تبليل أعلى، يعني توتر سطحي أقل. في الشكل (b) الزاوية أصغر، فالتوتر السطحي أقل."
  },
  {
   "id": "etching-material",
   "topic": "Adhesion & bonding",
   "q": "The step shown in the figure is ................ and the material used is ................",
   "options": [
-   "Priming / HEMA",
-   "Acid etching / 37% phosphoric acid",
+   "Priming / HEMA resin",
+   "Acid etching / phosphoric or citric acid",
    "Bonding / adhesive resin",
-   "Polishing / pumice"
+   "Polishing / pumice paste"
   ],
   "answer": 1,
-  "why": "The step is acid etching, done with 37% phosphoric acid."
+  "why": "The step is acid etching, done with phosphoric or citric acid.",
+  "terms": [
+   [
+    "phosphoric acid",
+    "حمض الفوسفوريك"
+   ],
+   [
+    "citric acid",
+    "حمض الستريك"
+   ],
+   [
+    "acid etching",
+    "التنقير بالحمض"
+   ],
+   [
+    "enamel",
+    "المينا"
+   ]
+  ],
+  "explain": "الخطوة = acid etching، والمادة حمض فوسفوريك أو ستريك زي ما السلايد كتبت. السلايد ما حددتش نسبة معينة."
  },
  {
   "id": "favourable-irregularities",
@@ -492,7 +1196,26 @@ var QUESTIONS = [
    "Wet and contaminated"
   ],
   "answer": 1,
-  "why": "Favourable irregularities for adhesion are shallow, regular and wide."
+  "why": "Favourable irregularities for adhesion are shallow, regular and wide.",
+  "terms": [
+   [
+    "irregularities",
+    "النتوءات"
+   ],
+   [
+    "adhesion",
+    "الالتصاق"
+   ],
+   [
+    "shallow",
+    "ضحل"
+   ],
+   [
+    "wide",
+    "واسع"
+   ]
+  ],
+  "explain": "النتوءات اللي بتمسك صح: shallow وwide وregular. العميقة والضيقة بتحبس هوا وفقاعات فبتضعف الربط."
  },
  {
   "id": "polymer-structure-types",
@@ -505,7 +1228,26 @@ var QUESTIONS = [
    "Amorphous, crystalline and semi-crystalline"
   ],
   "answer": 0,
-  "why": "According to the spatial structure, polymers are linear, branched or cross-linked."
+  "why": "According to the spatial structure, polymers are linear, branched or cross-linked.",
+  "terms": [
+   [
+    "linear",
+    "خطي"
+   ],
+   [
+    "branched",
+    "متفرع"
+   ],
+   [
+    "cross-linked",
+    "متشابك"
+   ],
+   [
+    "spatial structure",
+    "التركيب الفراغي"
+   ]
+  ],
+  "explain": "حسب ترتيب السلاسل في الفراغ: (a) linear و(b) branched و(c) cross-linked. الترتيب ده هو اللي بيفرق في خواص البوليمر."
  },
  {
   "id": "polymerization-factors",
@@ -513,12 +1255,31 @@ var QUESTIONS = [
   "q": "Polymerization reactions are associated with:",
   "options": [
    "Endothermic heat, expansion and complete conversion",
-   "Exothermic heat, polymerization shrinkage and residual monomer",
-   "Cooling, shrinkage and no residual monomer",
-   "A colour change only"
+   "Exothermic heat, shrinkage and residual monomer",
+   "Cooling of the mass and no residual monomer at all",
+   "A colour change only, with no change in volume"
   ],
   "answer": 1,
-  "why": "Polymerization reactions are associated with exothermic heat, polymerization shrinkage and residual monomer."
+  "why": "Polymerization reactions are associated with exothermic heat, polymerization shrinkage and residual monomer.",
+  "terms": [
+   [
+    "exothermic",
+    "طارد للحرارة"
+   ],
+   [
+    "polymerization shrinkage",
+    "انكماش البلمرة"
+   ],
+   [
+    "residual monomer",
+    "مونومر متبقي"
+   ],
+   [
+    "byproduct",
+    "ناتج ثانوي"
+   ]
+  ],
+  "explain": "البلمرة بتطلع حرارة (exothermic)، وبتقلل الحجم (shrinkage)، وبيتبقى مونومر ما اتفاعلش. في بلمرة التكاثف بيطلع ناتج ثانوي كمان."
  },
  {
   "id": "gtt-modifiers",
@@ -531,7 +1292,26 @@ var QUESTIONS = [
    "Fillers / pigments"
   ],
   "answer": 1,
-  "why": "Cross-linking raises the glass transition temperature; plasticizers lower it."
+  "why": "Cross-linking raises the glass transition temperature; plasticizers lower it.",
+  "terms": [
+   [
+    "glass transition temperature (GTT)",
+    "درجة التحول الزجاجي"
+   ],
+   [
+    "cross-linking",
+    "التشابك"
+   ],
+   [
+    "plasticizer",
+    "مادة ملدّنة"
+   ],
+   [
+    "softening",
+    "التطري"
+   ]
+  ],
+  "explain": "التشابك (cross linking) بيرفع الـGTT، والملدّنات (plasticizers) بتنزله. الصورة بتوضح إن البوليمر تحت الـTg بيبقى صلب وفوقها طري."
  },
  {
   "id": "polymerization-activation",
@@ -544,7 +1324,26 @@ var QUESTIONS = [
    "Acids, bases and salts"
   ],
   "answer": 1,
-  "why": "Activation in addition polymerization is done by heat, light or chemicals."
+  "why": "Activation in addition polymerization is done by heat, light or chemicals.",
+  "terms": [
+   [
+    "addition polymerization",
+    "بلمرة بالإضافة"
+   ],
+   [
+    "activation",
+    "التنشيط"
+   ],
+   [
+    "light curing",
+    "المعالجة بالضوء"
+   ],
+   [
+    "initiator",
+    "المبدئ"
+   ]
+  ],
+  "explain": "في بلمرة بالإضافة التنشيط بيكون بحرارة أو ضوء أو مواد كيميائية. الصورة بتوضح جهاز المعالجة بالضوء."
  },
  {
   "id": "gtt-acrylic-soft-liner",
@@ -557,7 +1356,26 @@ var QUESTIONS = [
    "Above / above"
   ],
   "answer": 1,
-  "why": "Acrylic dentures need a glass transition temperature above mouth temperature, while soft liners need it below."
+  "why": "Acrylic dentures need a glass transition temperature above mouth temperature, while soft liners need it below.",
+  "terms": [
+   [
+    "acrylic",
+    "الأكريليك"
+   ],
+   [
+    "soft denture liner",
+    "بطانة طقم طرية"
+   ],
+   [
+    "glass transition temperature",
+    "درجة التحول الزجاجي"
+   ],
+   [
+    "mouth temperature",
+    "درجة حرارة الفم"
+   ]
+  ],
+  "explain": "الأكريليك لازم GTT أعلى من حرارة الفم عشان يفضل صلب طول الوقت، والبطانة الطرية GTT أقل عشان تفضل طرية."
  },
  {
   "id": "plasticizer-types",
@@ -570,33 +1388,58 @@ var QUESTIONS = [
    "Primary and secondary / secondary"
   ],
   "answer": 0,
-  "why": "Plasticizers are external or internal; internal (copolymer) is preferred."
- },
- {
-  "id": "polymerization-not-factor",
-  "topic": "Polymers",
-  "q": "Factors associated with polymerization reactions include all of the following EXCEPT:",
-  "options": [
-   "Polymerization shrinkage",
-   "Evolution of heat (exothermic)",
-   "Increase in volume of the mass",
-   "Residual monomer"
+  "why": "Plasticizers are external or internal; internal (copolymer) is preferred.",
+  "terms": [
+   [
+    "plasticizer",
+    "مادة ملدّنة"
+   ],
+   [
+    "internal plasticizer",
+    "ملدّن داخلي"
+   ],
+   [
+    "external plasticizer",
+    "ملدّن خارجي"
+   ],
+   [
+    "copolymer",
+    "بوليمر مشترك"
+   ]
   ],
-  "answer": 2,
-  "why": "Polymerization causes shrinkage, not an increase in volume; it also releases heat and leaves residual monomer."
+  "explain": "الملدّنات نوعين: داخلي وخارجي، والمفضل الداخلي لأنه بيشتغل ملدّن وكوبوليمر في نفس الوقت ومش بيطلع من المادة مع الوقت."
  },
  {
   "id": "graft-polymer",
   "topic": "Polymers",
   "q": "The type of polymer shown in the figure is:",
   "options": [
-   "Linear polymer",
-   "Branched polymer",
+   "Branched copolymer",
    "Graft copolymer",
+   "Linear polymer",
    "Cross-linked polymer"
   ],
-  "answer": 2,
-  "why": "A chain of one monomer with side chains of another monomer is a graft copolymer."
+  "answer": 0,
+  "why": "The slide names this structure a branched copolymer: a main chain carrying side branches of another monomer.",
+  "terms": [
+   [
+    "branched copolymer",
+    "كوبوليمر متفرع"
+   ],
+   [
+    "graft copolymer",
+    "كوبوليمر مطعّم"
+   ],
+   [
+    "linear polymer",
+    "بوليمر خطي"
+   ],
+   [
+    "cross-linked polymer",
+    "بوليمر متشابك"
+   ]
+  ],
+  "explain": "سلسلة رئيسية من مونومر وعليها فروع من مونومر تاني. السلايد بتحلها branched copolymer، وفي كتب بتسميها graft copolymer، فخد بالك من الاسمين."
  },
  {
   "id": "stress-cell-corrosion",
@@ -609,33 +1452,90 @@ var QUESTIONS = [
    "A thin oxide layer on the surface"
   ],
   "answer": 1,
-  "why": "Stress cell corrosion arises at grain boundaries and in cold worked structures."
+  "why": "Stress cell corrosion arises at grain boundaries and in cold worked structures.",
+  "terms": [
+   [
+    "stress cell corrosion",
+    "تآكل خلايا الإجهاد"
+   ],
+   [
+    "grain boundaries",
+    "حدود الحبيبات"
+   ],
+   [
+    "cold worked structure",
+    "تركيب مشكّل على البارد"
+   ],
+   [
+    "residual stress",
+    "إجهاد متبقي"
+   ]
+  ],
+  "explain": "حدود الحبيبات والتركيب المشكّل على البارد فيهم إجهادات متبقية، فبيبقوا أنود وبيتآكلوا = stress cell corrosion."
  },
  {
   "id": "grain-boundary-corrosion",
   "topic": "Corrosion & passivity",
   "q": "The difference between grain and grain boundaries produces ................ type of corrosion.",
   "options": [
-   "Galvanic",
-   "Stress",
-   "Crevice",
-   "Pitting"
+   "Galvanic cell",
+   "Stress cell",
+   "Crevice cell",
+   "Concentration cell"
   ],
   "answer": 1,
-  "why": "The difference between grain and grain boundaries produces stress corrosion."
+  "why": "The difference between grain and grain boundaries produces stress cell corrosion.",
+  "terms": [
+   [
+    "grain boundary",
+    "حدود الحبيبات"
+   ],
+   [
+    "stress cell",
+    "خلية إجهاد"
+   ],
+   [
+    "galvanic",
+    "جلفاني"
+   ],
+   [
+    "corrosion",
+    "التآكل"
+   ]
+  ],
+  "explain": "الفرق في الطاقة بين الحبيبة وحدودها بيعمل خلية إجهاد، فحدود الحبيبات (اللي باينة في الميكروسكوب) بتتآكل."
  },
  {
   "id": "dissimilar-alloys-corrosion",
   "topic": "Corrosion & passivity",
   "q": "The presence of dissimilar alloys in the same oral cavity produces ................ type of corrosion.",
   "options": [
-   "Stress",
-   "Galvanic",
-   "Crevice",
-   "Erosion"
+   "Stress cell corrosion",
+   "Composition (galvanic) cell corrosion",
+   "Crevice corrosion at the contact point",
+   "Concentration cell corrosion in the mouth"
   ],
   "answer": 1,
-  "why": "Dissimilar alloys in the same oral cavity produce galvanic corrosion."
+  "why": "Dissimilar alloys in the same oral cavity produce a composition (galvanic) cell.",
+  "terms": [
+   [
+    "composition (galvanic) cell",
+    "خلية تركيب (جلفانية)"
+   ],
+   [
+    "dissimilar alloys",
+    "سبائك مختلفة"
+   ],
+   [
+    "oral cavity",
+    "تجويف الفم"
+   ],
+   [
+    "noble metal",
+    "معدن نبيل"
+   ]
+  ],
+  "explain": "سبيكتين مختلفين في نفس الفم مع اللعاب = بطارية جلفانية، والأقل نبلاً هو اللي بيتآكل. السلايد بتسميها composition cell (galvanic)."
  },
  {
   "id": "tarnish-definition",
@@ -648,33 +1548,90 @@ var QUESTIONS = [
    "A type of galvanic corrosion"
   ],
   "answer": 0,
-  "why": "Tarnish is surface oxidation and discolouration, i.e. loss of surface lustre of metals."
+  "why": "Tarnish is surface oxidation and discolouration, i.e. loss of surface lustre of metals.",
+  "terms": [
+   [
+    "tarnish",
+    "التصبغ وفقدان اللمعان"
+   ],
+   [
+    "lustre",
+    "اللمعان"
+   ],
+   [
+    "surface discoloration",
+    "تغير لون السطح"
+   ],
+   [
+    "corrosion",
+    "التآكل"
+   ]
+  ],
+  "explain": "Tarnish تغير في لون السطح وفقدان اللمعان بس، من غير تفكك للمعدن. لو المعدن نفسه بيتفكك، ده corrosion مش tarnish."
  },
  {
   "id": "passivity-definition",
   "topic": "Corrosion & passivity",
   "q": "Passivity is:",
   "options": [
-   "Loss of surface lustre of the metal",
-   "A continuous, non-porous, thin, adherent, translucent oxide layer that prevents further oxidation",
-   "Disintegration of the metal",
-   "A galvanic cell between two alloys"
+   "Loss of surface lustre and discolouration of the metal",
+   "A thin continuous non-porous adherent oxide layer",
+   "Disintegration of the metal by reaction with its environment",
+   "A galvanic cell formed between two dissimilar alloys"
   ],
   "answer": 1,
-  "why": "Passivity is a continuous non-porous thin adherent translucent oxide layer that prevents oxidation of the layers underneath."
+  "why": "Passivity is a continuous non-porous thin adherent translucent oxide layer that prevents oxidation of the layers underneath.",
+  "terms": [
+   [
+    "passivity",
+    "الخمول"
+   ],
+   [
+    "passive layer",
+    "الطبقة الخاملة"
+   ],
+   [
+    "non-porous",
+    "غير مسامية"
+   ],
+   [
+    "adherent",
+    "ملتصقة"
+   ]
+  ],
+  "explain": "الخمول = طبقة أكسيد رقيقة مستمرة غير مسامية وملتصقة، بتمنع الأكسدة اللي تحتها. أي خدش فيها بيرجع التآكل."
  },
  {
   "id": "bleach-passive-layer",
   "topic": "Corrosion & passivity",
   "q": "Cleaning base metal dental restorations with household bleach should be avoided because:",
   "options": [
-   "It increases the surface lustre",
-   "It thickens the passive layer",
-   "Acids attack the passive oxide layer and lead to pitting corrosion",
-   "It prevents galvanic corrosion"
+   "It increases the surface lustre of the metal",
+   "It thickens the passive oxide layer on the metal",
+   "It attacks the passive layer and causes pitting",
+   "It prevents galvanic corrosion between the metals"
   ],
   "answer": 2,
-  "why": "Acids in bleach attack the passive oxide layer, leading to pitting corrosion."
+  "why": "Acids in bleach attack the passive oxide layer, leading to pitting corrosion.",
+  "terms": [
+   [
+    "passive layer",
+    "الطبقة الخاملة"
+   ],
+   [
+    "pitting corrosion",
+    "التآكل النقري"
+   ],
+   [
+    "household bleach",
+    "المبيض المنزلي"
+   ],
+   [
+    "localized corrosion",
+    "تآكل موضعي"
+   ]
+  ],
+  "explain": "المبيض بيهاجم الطبقة الخاملة في المعدن الأساسي، فبيعمل تآكل نقطي (pitting) في مناطق صغيرة."
  },
  {
   "id": "eutectic-soldering",
@@ -687,33 +1644,90 @@ var QUESTIONS = [
    "They resist corrosion best"
   ],
   "answer": 1,
-  "why": "Eutectic alloys melt at the lowest melting point, which suits soldering."
+  "why": "Eutectic alloys melt at the lowest melting point, which suits soldering.",
+  "terms": [
+   [
+    "eutectic alloy",
+    "سبيكة يوتكتيك"
+   ],
+   [
+    "soldering",
+    "اللحام"
+   ],
+   [
+    "melting point",
+    "درجة الانصهار"
+   ],
+   [
+    "lowest melting point",
+    "أقل درجة انصهار"
+   ]
+  ],
+  "explain": "اليوتكتيك بتنصهر عند أقل درجة حرارة، وده المطلوب في اللحام عشان ما نأثرش على السبيكة الأصلية."
  },
  {
   "id": "solder-composition-corrosion",
   "topic": "Corrosion & passivity",
   "q": "The difference in composition between the solder alloy and the solder joint produces ................ type of corrosion.",
   "options": [
-   "Stress cell",
-   "Galvanic",
-   "Composition (concentration) cell",
-   "Crevice"
+   "Stress cell type of corrosion",
+   "Galvanic cell type of corrosion",
+   "Composition cell type of corrosion",
+   "Crevice cell type of corrosion"
   ],
   "answer": 2,
-  "why": "A difference in composition between solder and joint produces a composition cell."
+  "why": "A difference in composition between solder and joint produces a composition cell.",
+  "terms": [
+   [
+    "composition cell",
+    "خلية تركيز"
+   ],
+   [
+    "solder alloy",
+    "سبيكة اللحام"
+   ],
+   [
+    "solder joint",
+    "وصلة اللحام"
+   ],
+   [
+    "corrosion",
+    "التآكل"
+   ]
+  ],
+  "explain": "الفرق في التركيب بين اللحام والوصلة بيعمل خلية تركيز (composition cell)، والوصلة الأقل نبلاً هي اللي بتتآكل."
  },
  {
   "id": "metallic-polish-reason",
   "topic": "Corrosion & passivity",
   "q": "Metallic restorations should be highly finished and polished to avoid:",
   "options": [
-   "Tarnish only",
-   "Concentration cell corrosion and stress cell corrosion",
-   "Galvanic corrosion between two metals",
-   "Pitting corrosion of the passive layer"
+   "Tarnish of the restoration surface only",
+   "Concentration cell and stress cell corrosion",
+   "Galvanic corrosion between two different metals",
+   "Pitting corrosion of the passive oxide layer"
   ],
   "answer": 1,
-  "why": "Finishing and polishing avoid concentration cell corrosion (difference in oxygen tension) and stress cell corrosion."
+  "why": "Finishing and polishing avoid concentration cell corrosion (difference in oxygen tension) and stress cell corrosion.",
+  "terms": [
+   [
+    "finishing and polishing",
+    "التشطيب والتلميع"
+   ],
+   [
+    "concentration cell",
+    "خلية تركيز"
+   ],
+   [
+    "stress cell",
+    "خلية إجهاد"
+   ],
+   [
+    "surface roughness",
+    "خشونة السطح"
+   ]
+  ],
+  "explain": "الخشونة بتعمل اختلاف في وصول الأكسجين (concentration cell) وبتزود الإجهادات على السطح، فالتلميع بيقلل النوعين دول."
  },
  {
   "id": "esthetic-polish-reason",
@@ -726,7 +1740,26 @@ var QUESTIONS = [
    "A higher coefficient of thermal expansion"
   ],
   "answer": 1,
-  "why": "Polishing gives specular reflection to a shiny surface that simulates tooth structure and matches the colour."
+  "why": "Polishing gives specular reflection to a shiny surface that simulates tooth structure and matches the colour.",
+  "terms": [
+   [
+    "specular reflection",
+    "انعكاس مرآوي"
+   ],
+   [
+    "scattering",
+    "التشتت"
+   ],
+   [
+    "polishing",
+    "التلميع"
+   ],
+   [
+    "esthetic restoration",
+    "حشو تجميلي"
+   ]
+  ],
+  "explain": "التلميع بيدي انعكاس مرآوي (specular) فالسطح يبان زي السن الطبيعي واللون يتطابق. السطح الخشن بيشتت الضوء ويبان مختلف."
  },
  {
   "id": "sintering-method",
@@ -739,7 +1772,26 @@ var QUESTIONS = [
    "Electroplating"
   ],
   "answer": 2,
-  "why": "Sintering bonds metal particles by heat or pressure, e.g. amalgam tablets."
+  "why": "Sintering bonds metal particles by heat or pressure, e.g. amalgam tablets.",
+  "terms": [
+   [
+    "sintering",
+    "التلبيد"
+   ],
+   [
+    "powder particles",
+    "حبيبات المسحوق"
+   ],
+   [
+    "pores",
+    "المسام"
+   ],
+   [
+    "compaction",
+    "الكبس"
+   ]
+  ],
+  "explain": "التلبيد = ربط حبيبات المسحوق بضغط أو حرارة بدون سائل. في الشكل الحبيبات بتقرب من بعض والمسام بتقل."
  },
  {
   "id": "casting-ductility",
@@ -752,7 +1804,26 @@ var QUESTIONS = [
    "Electroforming / low"
   ],
   "answer": 1,
-  "why": "Casting gives high ductility."
+  "why": "Casting gives high ductility.",
+  "terms": [
+   [
+    "casting",
+    "الصب"
+   ],
+   [
+    "ductility",
+    "الليونة"
+   ],
+   [
+    "molten alloy",
+    "سبيكة منصهرة"
+   ],
+   [
+    "mould",
+    "القالب"
+   ]
+  ],
+  "explain": "الصب بيدي ductility عالية، والتشكيل على البارد بيقللها. الشكل بيوضح صب سبيكة منصهرة في قالب."
  },
  {
   "id": "casting-identify",
@@ -765,7 +1836,26 @@ var QUESTIONS = [
    "Electroforming"
   ],
   "answer": 0,
-  "why": "Pouring molten metal into a mould is casting."
+  "why": "Pouring molten metal into a mould is casting.",
+  "terms": [
+   [
+    "casting",
+    "الصب"
+   ],
+   [
+    "molten metal",
+    "معدن منصهر"
+   ],
+   [
+    "mould",
+    "القالب"
+   ],
+   [
+    "dendrites",
+    "التفرعات البلورية"
+   ]
+  ],
+  "explain": "صب معدن منصهر في قالب = casting. الرسم الصغير بيوضح انتقال المعدن من الحالة المنصهرة للصلبة."
  },
  {
   "id": "cold-working-effect",
@@ -778,7 +1868,26 @@ var QUESTIONS = [
    "Electroforming / increases"
   ],
   "answer": 1,
-  "why": "Cold working of metals decreases their ductility."
+  "why": "Cold working of metals decreases their ductility.",
+  "terms": [
+   [
+    "cold working",
+    "التشكيل على البارد"
+   ],
+   [
+    "ductility",
+    "الليونة"
+   ],
+   [
+    "work hardening",
+    "التصلد بالإجهاد"
+   ],
+   [
+    "deformation",
+    "التشكل"
+   ]
+  ],
+  "explain": "الطرق والتشكيل على البارد بيصلّد المعدن وبيقلل ليونته، عشان كده بعد التشكيل بتحتاج annealing عشان ترجع الليونة."
  },
  {
   "id": "sintering-identify",
@@ -791,12 +1900,31 @@ var QUESTIONS = [
    "Electroforming"
   ],
   "answer": 2,
-  "why": "Sintering is the bonding of metal particles by pressure or heat in the absence of any liquid."
+  "why": "Sintering is the bonding of metal particles by pressure or heat in the absence of any liquid.",
+  "terms": [
+   [
+    "sintering",
+    "التلبيد"
+   ],
+   [
+    "amalgam tablets",
+    "أقراص الأملجم"
+   ],
+   [
+    "metal powder",
+    "مسحوق المعدن"
+   ],
+   [
+    "liquid phase",
+    "طور سائل"
+   ]
+  ],
+  "explain": "ربط حبيبات المعدن بضغط أو حرارة من غير أي سائل = sintering. المنتجات اللي في الصورة (أقراص وكبسولات الأملجم) بتتعمل بالطريقة دي."
  },
  {
   "id": "electroforming-identify",
   "topic": "Shaping of metals",
-  "q": "The method of metal shaping shown in the figure is:",
+  "q": "The metal shaping method shown in the figure is:",
   "options": [
    "Casting",
    "Sintering",
@@ -804,7 +1932,26 @@ var QUESTIONS = [
    "Electroforming"
   ],
   "answer": 3,
-  "why": "Deposition of metal from a solution using an electric current is electroforming."
+  "why": "Deposition of metal from a solution using an electric current is electroforming.",
+  "terms": [
+   [
+    "electroforming",
+    "التشكيل الكهربائي"
+   ],
+   [
+    "electroplating",
+    "الطلاء الكهربائي"
+   ],
+   [
+    "electrolyte",
+    "محلول إلكتروليتي"
+   ],
+   [
+    "deposition",
+    "الترسيب"
+   ]
+  ],
+  "explain": "ترسيب معدن من محلول بتيار كهربائي على نموذج = electroforming، وده اللي في رسم البطارية والحلتين."
  },
  {
   "id": "emf-series",
@@ -817,7 +1964,26 @@ var QUESTIONS = [
    "A list of alloys arranged according to density"
   ],
   "answer": 0,
-  "why": "The electromotive force series is the arrangement of metals according to their electrode potential."
+  "why": "The electromotive force series is the arrangement of metals according to their electrode potential.",
+  "terms": [
+   [
+    "electromotive force series",
+    "سلسلة القوى الدافعة"
+   ],
+   [
+    "electrode potential",
+    "جهد القطب"
+   ],
+   [
+    "noble",
+    "نبيل"
+   ],
+   [
+    "corrosion",
+    "التآكل"
+   ]
+  ],
+  "explain": "السلسلة هي ترتيب المعادن حسب جهد القطب. اللي قيمته أقل (least noble) هو اللي بيتآكل، وده المكتوب في الصورة."
  },
  {
   "id": "amalgam-pain-causes",
@@ -830,20 +1996,58 @@ var QUESTIONS = [
    "Creep and fatigue"
   ],
   "answer": 0,
-  "why": "Amalgam restorations can cause pain through galvanic shock and thermal shock (and corrosion)."
+  "why": "Amalgam restorations can cause pain through galvanic shock and thermal shock (and corrosion).",
+  "terms": [
+   [
+    "galvanic shock",
+    "صدمة جلفانية"
+   ],
+   [
+    "thermal shock",
+    "صدمة حرارية"
+   ],
+   [
+    "amalgam",
+    "الأملجم"
+   ],
+   [
+    "pain",
+    "ألم"
+   ]
+  ],
+  "explain": "ألم الأملجم سببه صدمة حرارية (توصيل حراري عالي) أو صدمة جلفانية لما يبقى فيه معدن تاني في نفس الفم."
  },
  {
   "id": "composite-margin-discoloration",
   "topic": "Clinical cases",
   "q": "The main possible cause of marginal discolouration around composite restorations is:",
   "options": [
-   "High thermal conductivity of the composite",
-   "The difference in the coefficient of thermal expansion and contraction between composite and tooth structure",
-   "Low hardness of enamel",
-   "Roughness of the composite after polishing"
+   "High thermal conductivity of the composite filling",
+   "The thermal expansion difference with the tooth",
+   "Low hardness of the enamel around the margin",
+   "Roughness of the composite after polishing it"
   ],
   "answer": 1,
-  "why": "The difference in the coefficient of thermal expansion and contraction between composite and tooth structure causes it."
+  "why": "The difference in the coefficient of thermal expansion and contraction between composite and tooth structure causes it.",
+  "terms": [
+   [
+    "coefficient of thermal expansion",
+    "معامل التمدد الحراري"
+   ],
+   [
+    "marginal discoloration",
+    "تصبغ الحواف"
+   ],
+   [
+    "composite",
+    "الكومبوزيت"
+   ],
+   [
+    "tooth structure",
+    "نسيج السن"
+   ]
+  ],
+  "explain": "الفرق الكبير في معامل التمدد الحراري بين الكومبوزيت والسن بيعمل فجوة ميكروسكوبية على الحواف، الصبغات تدخل فيها وتصبغ."
  },
  {
   "id": "ceramo-metallic-cte",
@@ -856,7 +2060,26 @@ var QUESTIONS = [
    "It lowers the melting point of the alloy"
   ],
   "answer": 0,
-  "why": "A slight mismatch in the coefficient of thermal expansion gives better bonding between metal and ceramic."
+  "why": "A slight mismatch in the coefficient of thermal expansion gives better bonding between metal and ceramic.",
+  "terms": [
+   [
+    "ceramo-metallic",
+    "خزفي معدني"
+   ],
+   [
+    "coefficient of thermal expansion",
+    "معامل التمدد الحراري"
+   ],
+   [
+    "porcelain",
+    "البورسلين"
+   ],
+   [
+    "metal-ceramic bond",
+    "ربط المعدن بالسيراميك"
+   ]
+  ],
+  "explain": "مطلوب فرق بسيط في معامل التمدد (المعدن أعلى من البورسلين) عشان البورسلين يبقى تحت ضغط ويتمسك أكتر، مش العكس."
  },
  {
   "id": "denture-teeth-cte",
@@ -869,20 +2092,58 @@ var QUESTIONS = [
    "To prevent metamerism"
   ],
   "answer": 0,
-  "why": "A mismatch between denture base and artificial teeth leads to crazing."
+  "why": "A mismatch between denture base and artificial teeth leads to crazing.",
+  "terms": [
+   [
+    "crazing",
+    "تشقق سطحي"
+   ],
+   [
+    "coefficient of thermal expansion",
+    "معامل التمدد الحراري"
+   ],
+   [
+    "denture base",
+    "قاعدة الطقم"
+   ],
+   [
+    "artificial teeth",
+    "أسنان الطقم"
+   ]
+  ],
+  "explain": "لو معامل التمدد مختلف بين القاعدة والأسنان، مع تغير حرارة الفم بيتعمل إجهاد وتظهر شقوق (crazing) في القاعدة."
  },
  {
   "id": "deep-metallic-filling-pain",
   "topic": "Clinical cases",
   "q": "A patient complains of pain from a tooth with a deep metallic filling when drinking cold and hot liquids. The cause is:",
   "options": [
-   "High thermal conductivity of the filling without sufficient dentin thickness",
+   "High thermal conductivity with thin dentine left",
    "Low thermal conductivity of the filling",
    "Galvanic shock between two metals",
    "Marginal percolation around the filling"
   ],
   "answer": 0,
-  "why": "The high thermal conductivity of the filling without sufficient dentin thickness causes the pain; an insulating base under the filling solves it."
+  "why": "The high thermal conductivity of the filling with too little dentine thickness causes the pain; an insulating base solves it.",
+  "terms": [
+   [
+    "thermal conductivity",
+    "التوصيل الحراري"
+   ],
+   [
+    "insulating base",
+    "قاعدة عازلة"
+   ],
+   [
+    "dentin thickness",
+    "سمك العاج"
+   ],
+   [
+    "pulp",
+    "اللب"
+   ]
+  ],
+  "explain": "المعدن بيوصّل الحرارة بسرعة. لو العاج اللي فاضل رقيق، الحرارة توصل للب بسرعة ويحصل ألم. الحل قاعدة عازلة تحت الحشو."
  },
  {
   "id": "old-restoration-margins",
@@ -890,12 +2151,31 @@ var QUESTIONS = [
   "q": "An old anterior aesthetic restoration shows discoloured margins, recurrent caries and hypersensitivity. The cause is:",
   "options": [
    "High thermal conductivity of the restoration",
-   "Marginal percolation due to a difference in the coefficient of thermal expansion between tooth and filling",
-   "Coring of the alloy",
-   "Tarnish of the composite"
+   "Marginal percolation from thermal expansion mismatch",
+   "Coring of the alloy during solidification",
+   "Tarnish of the composite resin over the years"
   ],
   "answer": 1,
-  "why": "Marginal percolation from the difference in the coefficient of thermal expansion between tooth and filling causes it."
+  "why": "Marginal percolation from the difference in the coefficient of thermal expansion between tooth and filling causes it.",
+  "terms": [
+   [
+    "marginal percolation",
+    "التسرب الحافي"
+   ],
+   [
+    "recurrent caries",
+    "تسوس متكرر"
+   ],
+   [
+    "hypersensitivity",
+    "حساسية"
+   ],
+   [
+    "coefficient of thermal expansion",
+    "معامل التمدد الحراري"
+   ]
+  ],
+  "explain": "الفرق في التمدد الحراري بيعمل تسرب على الحواف (marginal percolation)، فالسوائل والبكتيريا تدخل، فيحصل تصبغ وتسوس متكرر وحساسية."
  },
  {
   "id": "caries-class-case",
@@ -908,6 +2188,25 @@ var QUESTIONS = [
    "Class V / dental amalgam / chemical bonding"
   ],
   "answer": 0,
-  "why": "Class I caries, dental amalgam, and macromechanical interlocking."
+  "why": "Class I caries, dental amalgam, and macromechanical interlocking.",
+  "terms": [
+   [
+    "Class I caries",
+    "تسوس الدرجة الأولى"
+   ],
+   [
+    "amalgam",
+    "الأملجم"
+   ],
+   [
+    "macromechanical interlocking",
+    "تعشيق ميكانيكي كبير"
+   ],
+   [
+    "micromechanical bonding",
+    "ربط ميكانيكي دقيق"
+   ]
+  ],
+  "explain": "التسوس في الحفر والشقوق العلوية = Class I. الأنسب أملجم لأنه بيتحمل المضغ، وثباته بالتعشيق الميكانيكي في التحضير مش بلزق."
  }
 ];

@@ -29,6 +29,9 @@
     options: document.getElementById('options'),
     feedback: document.getElementById('feedback'),
     why: document.getElementById('whyText'),
+    study: document.getElementById('studyBlock'),
+    terms: document.getElementById('termsList'),
+    explain: document.getElementById('explainText'),
     prev: document.getElementById('prevBtn'),
     next: document.getElementById('nextBtn'),
     mistakesList: document.getElementById('mistakesList'),
@@ -115,6 +118,35 @@
     window.scrollTo(0, 0);
   }
 
+  function renderStudy(q, a) {
+    if (!a) {
+      el.study.hidden = true;
+      el.terms.innerHTML = '';
+      el.explain.textContent = '';
+      return;
+    }
+    el.terms.innerHTML = '';
+    (q.terms || []).forEach(function (pair) {
+      var li = document.createElement('li');
+      var en = document.createElement('span');
+      en.className = 'term-en';
+      en.dir = 'ltr';
+      en.textContent = pair[0];
+      var eq = document.createElement('span');
+      eq.className = 'term-eq';
+      eq.textContent = '=';
+      var ar = document.createElement('span');
+      ar.className = 'term-ar';
+      ar.textContent = pair[1];
+      li.appendChild(en);
+      li.appendChild(eq);
+      li.appendChild(ar);
+      el.terms.appendChild(li);
+    });
+    el.explain.textContent = q.explain || '';
+    el.study.hidden = !(q.terms && q.terms.length) && !q.explain;
+  }
+
   function renderQuiz() {
     var items = list();
     if (!items.length) return;
@@ -176,6 +208,7 @@
       el.why.textContent = q.why;
       el.why.hidden = false;
     }
+    renderStudy(q, a);
 
     el.prev.disabled = state.cur === 0;
     el.next.disabled = state.cur === items.length - 1;
@@ -236,6 +269,10 @@
       w.className = 'm-why';
       w.textContent = item.q.why;
 
+      var ex = document.createElement('div');
+      ex.className = 'm-explain';
+      ex.textContent = item.q.explain || '';
+
       var btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'm-jump';
@@ -250,6 +287,7 @@
       body.appendChild(c);
       body.appendChild(r);
       body.appendChild(w);
+      if (item.q.explain) body.appendChild(ex);
       body.appendChild(btn);
       card.appendChild(img);
       card.appendChild(body);

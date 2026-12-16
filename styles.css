@@ -197,3 +197,27 @@ body.is-locked{overflow:hidden}
 .card p{font-size:14px; line-height:1.55; color:#374151}
 .m-q{direction:ltr; text-align:left; font-size:13.5px; color:#111827; font-weight:600}
 .m-why{direction:ltr; text-align:left; font-size:12.5px; color:#134e4a; background:#f0fdfa; border-radius:8px; padding:6px 8px}
+
+/* ---------- glossary + explanation under each answered question ---------- */
+.study{display:grid; gap:10px; margin-top:10px}
+.study-card{
+  background:#fff; border:1px solid var(--line); border-radius:14px; padding:11px 12px;
+}
+.study-title{
+  font-size:12.5px; font-weight:800; color:var(--accent); margin-bottom:8px;
+  display:flex; align-items:center; gap:6px;
+}
+.study-title::before{content:""; width:7px; height:7px; border-radius:50%; background:var(--accent); flex:none}
+.terms{list-style:none; margin:0; padding:0; display:grid; gap:6px}
+.terms li{
+  display:flex; align-items:baseline; gap:7px; flex-wrap:wrap;
+  font-size:14px; line-height:1.45; padding:5px 8px; border-radius:9px; background:#f8fafc;
+}
+.term-en{font-weight:700; color:#0f172a; letter-spacing:.1px}
+.term-eq{color:#9ca3af; font-weight:600}
+.term-ar{color:#134e4a; font-weight:600}
+.explain-card{background:#f0fdfa; border-color:#99f6e4}
+.explain-text{
+  font-size:14.5px; line-height:1.7; color:#134e4a; margin:0; font-weight:500;
+}
+.m-explain{font-size:12.5px; color:#134e4a; background:#f0fdfa; border-radius:8px; padding:6px 8px; line-height:1.6}

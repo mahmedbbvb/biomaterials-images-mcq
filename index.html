@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0f766e">
 <title>البايو ماتيريال العملي — أسئلة بالصور</title>
-<link rel="stylesheet" href="styles.css?v=1">
+<link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
 <header class="topbar">
@@ -37,6 +37,17 @@
     <div class="feedback" id="feedback" aria-live="polite"></div>
     <p class="why" id="whyText" dir="ltr" hidden></p>
 
+    <div class="study" id="studyBlock" hidden>
+      <div class="study-card">
+        <div class="study-title">الكلمات المهمة</div>
+        <ul class="terms" id="termsList"></ul>
+      </div>
+      <div class="study-card explain-card">
+        <div class="study-title">الشرح</div>
+        <p class="explain-text" id="explainText"></p>
+      </div>
+    </div>
+
     <div class="pagefoot">
       <a class="foot-btn hub" href="https://mahmedbbvb.github.io/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 10.5 12 4l8 6.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 10v9.2c0 .5.4.8.9.8h10.2c.5 0 .9-.3.9-.8V10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>كل المواد</span></a>
       <button id="introBtn" type="button" class="foot-btn">
@@ -63,6 +74,7 @@
       <h2>عن التطبيق</h2>
       <p>بنك أسئلة بالصور للامتحان العملي — Dental Biomaterials I (PDD131).</p>
       <p>كل صورة مأخوذة من ملف المراجعة <span dir="ltr">«dental biomaterials I revision - Fall 2261»</span>، وكل إجابة صحيحة مأخوذة من إجابة المحاضرة نفسها (ملاحظات السلايد) أو من نص الإجابة على السلايد.</p>
+      <p>تحت كل سؤال بعد ما تجاوب: أهم المصطلحات إنجليزي = عربي، وشرح قصير بالعربي من نفس السلايد.</p>
       <p>الاختيارات بتتلخبط كل مرة، والتقدم محفوظ في المتصفح.</p>
       <div class="about-actions">
         <button class="nav-btn" id="aboutBack" type="button">رجوع للأسئلة</button>
@@ -76,7 +88,7 @@
   <button class="nav-btn primary" id="nextBtn" type="button">التالي</button>
 </nav>
 
-<script src="data.js?v=1"></script>
-<script src="app.js?v=1"></script>
+<script src="data.js?v=3"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>
