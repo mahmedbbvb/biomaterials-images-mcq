@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var KEY = 'biomaterials-img-v1';
+  var KEY = 'biomaterials-img-v2';
   var LETTERS = ['A', 'B', 'C', 'D'];
 
   var ALL = QUESTIONS.slice();
@@ -52,7 +52,7 @@
     if (!raw) return;
     try {
       var data = JSON.parse(raw);
-      if (!data || data.v !== 1) return;
+      if (!data || data.v !== 2) return;
       state.cur = typeof data.cur === 'number' ? data.cur : 0;
       state.filter = data.filter || 'all';
       state.answers = data.answers || {};
@@ -63,7 +63,7 @@
   function save() {
     try {
       localStorage.setItem(KEY, JSON.stringify({
-        v: 1, cur: state.cur, filter: state.filter,
+        v: 2, cur: state.cur, filter: state.filter,
         answers: state.answers, orders: state.orders
       }));
     } catch (e) {}
